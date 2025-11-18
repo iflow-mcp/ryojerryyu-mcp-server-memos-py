@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-memos"
+name = "iflow-mcp_mcp-server-memos"
 version = "0.1.15"
 description = "Add your description here"
 readme = "README.md"
@@ -31,3 +31,6 @@ Repository = "https://github.com/RyoJerryYu/mcp-server-memos-py"
 
 [tool.uv]
 package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_memos"]
